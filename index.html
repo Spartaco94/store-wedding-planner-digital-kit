@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Planner Digital Kit</title>
+  <meta name="description" content="Questo store offre un kit completo per la pianificazione di matrimoni, che include template per invi">
+  <meta name="keywords" content="template matrimonio, planner matrimonio, inviti digitali matrimonio, checklist matrimonio, guida pianificazione matrimonio">
+  <meta property="og:title" content="Wedding Planner Digital Kit">
+  <meta property="og:description" content="Questo store offre un kit completo per la pianificazione di matrimoni, che include template per invi">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="logo">Wedding Planner Digital Kit</a>
+      <div class="nav-links">
+        <a href="#products">Prodotti</a>
+        <a href="#about">Chi Siamo</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Wedding Planner Digital Kit</h1>
+      <p class="subtitle">Questo store offre un kit completo per la pianificazione di matrimoni, che include template per invi</p>
+      <a href="#products" class="btn-primary">Esplora i Prodotti</a>
+    </div>
+  </header>
+
+  <section id="products" class="products-section">
+    <div class="container">
+      <h2>I Nostri Prodotti</h2>
+      
+      <div class="products-grid">
+        
+        <div class="product-card" data-category="Wedding Planning Digitale">
+          <div class="product-badge">PDF</div>
+          <div class="product-icon">📄</div>
+          <h3>Template Inviti Matrimonio</h3>
+          <p>Template personalizzabili per inviti di matrimonio, facili da modificare.</p>
+          
+          <div class="product-footer">
+            <span class="price">&euro;1015.00</span>
+            <a href="product-0.html" class="btn-buy">Scopri</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="Wedding Planning Digitale">
+          <div class="product-badge">PDF</div>
+          <div class="product-icon">📄</div>
+          <h3>Checklist Matrimonio Completa</h3>
+          <p>Una checklist dettagliata per ogni fase della pianificazione.</p>
+          
+          <div class="product-footer">
+            <span class="price">&euro;510.00</span>
+            <a href="product-1.html" class="btn-buy">Scopri</a>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="Wedding Planning Digitale">
+          <div class="product-badge">PDF</div>
+          <div class="product-icon">📄</div>
+          <h3>Planner Giornaliero per Sposi</h3>
+          <p>Un planner per gestire le attività quotidiane durante i preparativi.</p>
+          
+          <div class="product-footer">
+            <span class="price">&euro;1520.00</span>
+            <a href="product-2.html" class="btn-buy">Scopri</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="container">
+      <h2>Chi Siamo</h2>
+      <p>Questo store offre un kit completo per la pianificazione di matrimoni, che include template per inviti, checklist e planner personalizzabili. Target ideale sono le coppie in procinto di sposarsi, specialmente quelle che cercano soluzioni pratiche e veloci per organizzare il loro grande giorno. Con l'aumento delle celebrazioni di matrimoni nel 2026, il volume di mercato per questi prodotti è in crescita esponenziale.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Wedding Planner Digital Kit. Tutti i diritti riservati.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        document.querySelectorAll('.product-card').forEach(card => {
+          card.style.display = (filter === 'all' || card.dataset.category === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
